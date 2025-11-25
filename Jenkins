@@ -10,7 +10,7 @@ pipeline {
 
         stage('Step 2') {
             steps {
-                echo "This is Step 2"
+                echo "This is Step 2 Github Hook Test"
             }
         }
 
